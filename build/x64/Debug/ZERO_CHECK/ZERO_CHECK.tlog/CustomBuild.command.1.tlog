@@ -1,0 +1,10 @@
+^C:\USERS\ADMIN\DOCUMENTS\LAURA-ROSE\ECE ING3\GIT\SPACEINVADERS\BUILD\CMAKEFILES\B6A6B110F3163D4A374BD91A8FCC9E83\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/Admin/Documents/Laura-Rose/ECE ING3/Git/SpaceInvaders" "-BC:/Users/Admin/Documents/Laura-Rose/ECE ING3/Git/SpaceInvaders/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/Admin/Documents/Laura-Rose/ECE ING3/Git/SpaceInvaders/build/space_invaders.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

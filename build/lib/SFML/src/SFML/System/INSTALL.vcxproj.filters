@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Admin\Documents\Laura-Rose\ECE ING3\Git\SpaceInvaders\build\CMakeFiles\4cf62a7955753a8fac57325e46505993\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{EE6859F5-ACFD-3E74-845C-6E710E3F06E1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
