@@ -2,13 +2,13 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "bin/MinSizeRel/sfml-graphics-2.dll"
+			"path" : "bin/RelWithDebInfo/sfml-graphics-2.dll"
 		},
 		{
-			"path" : "lib/SFML/lib/MinSizeRel/sfml-graphics.lib"
+			"path" : "lib/SFML/lib/RelWithDebInfo/sfml-graphics.lib"
 		},
 		{
-			"path" : "lib/SFML/lib/MinSizeRel/sfml-graphics-d.pdb"
+			"path" : "lib/SFML/lib/RelWithDebInfo/sfml-graphics-d.pdb"
 		}
 	],
 	"backtrace" : 2,
@@ -143,7 +143,7 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "/DWIN32 /D_WINDOWS /GR /EHsc /O1 /Ob1 /DNDEBUG -std:c++14 -MD"
+					"fragment" : "/DWIN32 /D_WINDOWS /GR /EHsc /Zi /O2 /Ob1 /DNDEBUG -std:c++14 -MD"
 				},
 				{
 					"fragment" : " /W4 /w14242 /w14254 /w14263 /w14265 /w14287 /we4289 /w14296 /w14311 /w14545 /w14546 /w14547 /w14549 /w14555 /w14619 /w14640 /w14826 /w14905 /w14906 /w14928 /wd4996 /wd4068 /wd4505 /wd4800"
@@ -301,11 +301,11 @@
 			"id" : "sfml-system::@a0857d3fa2d27435d485"
 		},
 		{
-			"backtrace" : 4,
-			"id" : "sfml-window::@662453be02e81ddd067b"
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
 		},
 		{
-			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+			"backtrace" : 4,
+			"id" : "sfml-window::@662453be02e81ddd067b"
 		}
 	],
 	"folder" : 
@@ -336,17 +336,17 @@
 		"commandFragments" : 
 		[
 			{
-				"fragment" : "/machine:x64 /INCREMENTAL:NO",
+				"fragment" : "/machine:x64 /debug /INCREMENTAL",
 				"role" : "flags"
 			},
 			{
 				"backtrace" : 4,
-				"fragment" : "..\\..\\..\\lib\\MinSizeRel\\sfml-window.lib",
+				"fragment" : "..\\..\\..\\lib\\RelWithDebInfo\\sfml-window.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 6,
-				"fragment" : "..\\..\\..\\lib\\MinSizeRel\\sfml-system.lib",
+				"fragment" : "..\\..\\..\\lib\\RelWithDebInfo\\sfml-system.lib",
 				"role" : "libraries"
 			},
 			{

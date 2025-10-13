@@ -2,10 +2,10 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "bin/MinSizeRel/space_invaders.exe"
+			"path" : "bin/Release/space_invaders.exe"
 		},
 		{
-			"path" : "bin/MinSizeRel/space_invaders.pdb"
+			"path" : "bin/Release/space_invaders.pdb"
 		}
 	],
 	"backtrace" : 1,
@@ -86,7 +86,7 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "/DWIN32 /D_WINDOWS /GR /EHsc /O1 /Ob1 /DNDEBUG -std:c++14 -MD"
+					"fragment" : "/DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++14 -MD"
 				}
 			],
 			"includes" : 
@@ -126,11 +126,11 @@
 			"id" : "sfml-system::@a0857d3fa2d27435d485"
 		},
 		{
-			"backtrace" : 3,
-			"id" : "sfml-window::@662453be02e81ddd067b"
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
 		},
 		{
-			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+			"backtrace" : 3,
+			"id" : "sfml-window::@662453be02e81ddd067b"
 		},
 		{
 			"backtrace" : 3,
@@ -143,7 +143,7 @@
 		"commandFragments" : 
 		[
 			{
-				"fragment" : "/DWIN32 /D_WINDOWS /GR /EHsc /O1 /Ob1 /DNDEBUG -MD",
+				"fragment" : "/DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -MD",
 				"role" : "flags"
 			},
 			{
@@ -157,17 +157,17 @@
 			},
 			{
 				"backtrace" : 3,
-				"fragment" : "lib\\SFML\\lib\\MinSizeRel\\sfml-graphics.lib",
+				"fragment" : "lib\\SFML\\lib\\Release\\sfml-graphics.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 5,
-				"fragment" : "lib\\SFML\\lib\\MinSizeRel\\sfml-window.lib",
+				"fragment" : "lib\\SFML\\lib\\Release\\sfml-window.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 7,
-				"fragment" : "lib\\SFML\\lib\\MinSizeRel\\sfml-system.lib",
+				"fragment" : "lib\\SFML\\lib\\Release\\sfml-system.lib",
 				"role" : "libraries"
 			},
 			{
